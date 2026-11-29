@@ -1,0 +1,24 @@
+[
+  {
+    "id": "toy_positive_composition_not_a_biological_finding",
+    "sequence": "KKRRAAAA",
+    "length": 8,
+    "positive_residues_KR": 4,
+    "negative_residues_DE": 0,
+    "charge_density_proxy": 0.5,
+    "hydrophobic_fraction_AILMFWYV": 0.5,
+    "method": "composition-v1; histidine, termini, pH and modifications are not modeled",
+    "activity_prediction": null
+  },
+  {
+    "id": "toy_negative_composition_not_a_biological_finding",
+    "sequence": "DDEEVVVV",
+    "length": 8,
+    "positive_residues_KR": 0,
+    "negative_residues_DE": 4,
+    "charge_density_proxy": -0.5,
+    "hydrophobic_fraction_AILMFWYV": 0.5,
+    "method": "composition-v1; histidine, termini, pH and modifications are not modeled",
+    "activity_prediction": null
+  }
+]
